@@ -1,14 +1,24 @@
-# Node.js
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Pythong
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
 
-# Environment files
-.env
+# Virtual environment
+venv/
+.venv/
 
-shschools/frontend/node_modules/
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
